@@ -1,3 +1,3 @@
 
-- (`<game>`)[game]
-- (`<sprite>`)[sprite]
+- [`<game>`](https://github.com/evilfer/react-phaser/wiki/game)
+- [`<sprite>`](https://github.com/evilfer/react-phaser/wiki/sprite)
