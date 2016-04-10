@@ -4,6 +4,7 @@
 - [`<graphics>`](/evilfer/react-phaser/wiki/graphics)
     - [`<rect>`](/evilfer/react-phaser/wiki/rect)
     - [`<line>`](/evilfer/react-phaser/wiki/line)
-    - [`<lineto>`](/evilfer/react-phaser/wiki/lineto)
     - [`<circle>`](/evilfer/react-phaser/wiki/circle)
     - [`<shape>`](/evilfer/react-phaser/wiki/shape)
+        - [`<lineto>`](/evilfer/react-phaser/wiki/lineto)
+        - [`<curveto>`](/evilfer/react-phaser/wiki/lineto)
