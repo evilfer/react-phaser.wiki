@@ -7,7 +7,7 @@ React-phaser allows game developers to create a Phaser game through React nodes.
 - Phaser objects are represented as React VDOM nodes; react-phaser reacts to VDOM changes by adding, updating or removing Phaser objects.
 - React-phaser users a React version unhooked from browser DOM manipulation.
 
-See the [example code](https://github.com/evilfer/react-phaser/tree/master/src/examples) to see an implementation of the Phaser [Making your first game tutorial](http://phaser.io/tutorials/making-your-first-phaser-game).
+See the [example code](/evilfer/react-phaser/tree/master/src/examples) to see an implementation of the Phaser [Making your first game tutorial](http://phaser.io/tutorials/making-your-first-phaser-game).
 
 ## Getting started
 

@@ -1,5 +1,3 @@
-# sprite
-
 `<sprite/>` renders a `Phaser.Sprite` in the scene. Sprites can only be created under a `<game>`
 or `<group>` node.
 

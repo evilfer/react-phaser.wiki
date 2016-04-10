@@ -1,5 +1,3 @@
-# game
-
 `<game/>` creates a `Phaser.Game`. It must be the root native component. This means that it can
 be rendered under your own components (React classes that you create), but it should not be
 nested under any other react-phaser node.

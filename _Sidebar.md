@@ -1,4 +1,4 @@
 - Home
 - Nodes
-    * game
+    * [`<game>`]()
     * sprite
