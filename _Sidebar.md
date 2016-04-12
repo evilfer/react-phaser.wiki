@@ -9,3 +9,7 @@
         - [`<shape>`](/evilfer/react-phaser/wiki/shape)
             - [`<lineto>`](/evilfer/react-phaser/wiki/lineto)
             - [`<curveto>`](/evilfer/react-phaser/wiki/lineto)
+    - [`<assets>`](/evilfer/react-phaser/wiki/assets)
+        - [`<rendertexture>`](/evilfer/react-phaser/wiki/rendertexture)
+        - [`<renderimage>`](/evilfer/react-phaser/wiki/renderimage)
+

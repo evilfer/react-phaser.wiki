@@ -1,10 +1,13 @@
 
-- [`<game>`](/evilfer/react-phaser/wiki/game)
-- [`<sprite>`](/evilfer/react-phaser/wiki/sprite)
-- [`<graphics>`](/evilfer/react-phaser/wiki/graphics)
-    - [`<rect>`](/evilfer/react-phaser/wiki/rect)
-    - [`<line>`](/evilfer/react-phaser/wiki/line)
-    - [`<circle>`](/evilfer/react-phaser/wiki/circle)
-    - [`<shape>`](/evilfer/react-phaser/wiki/shape)
-        - [`<lineto>`](/evilfer/react-phaser/wiki/lineto)
-        - [`<curveto>`](/evilfer/react-phaser/wiki/lineto)
+- [`<game>`](/evilfer/react-phaser/wiki/game): A Phaser.Game object
+- [`<sprite>`](/evilfer/react-phaser/wiki/sprite): A Phaser.Sprite object
+- [`<graphics>`](/evilfer/react-phaser/wiki/graphics): A Phaser.Graphics object
+    - [`<rect>`](/evilfer/react-phaser/wiki/rect): Renders a rectangle to a React.Graphics object
+    - [`<line>`](/evilfer/react-phaser/wiki/line): Renders a line to a React.Graphics object
+    - [`<circle>`](/evilfer/react-phaser/wiki/circle): Renders a circle to a React.Graphics object
+    - [`<shape>`](/evilfer/react-phaser/wiki/shape): Renders a shape to a React.Graphics object
+        - [`<lineto>`](/evilfer/react-phaser/wiki/lineto): Renders a line inside a shape
+        - [`<curveto>`](/evilfer/react-phaser/wiki/curveto): Renders a curve inside a shape
+- [`<assets>`](/evilfer/react-phaser/wiki/assets): Loads assets in a Phaser.Game preload method
+    - [`<rendertexture>`](/evilfer/react-phaser/wiki/rendertexture): Renders a texture and loads it to the asset cache
+    - [`<renderimage>`](/evilfer/react-phaser/wiki/renderimage): Renders an image or spritesheet and loads it to the asset cache

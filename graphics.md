@@ -8,8 +8,14 @@ The rendering is defined by the children nodes:
 - [`<line>`](/evilfer/react-phaser/wiki/line)
 - [`<shape>`](/evilfer/react-phaser/wiki/shape)
 
+The first time a `<graphics>` node is rendered, it draws all
+its children. After that, when a new children is added, or an
+existing one is updated or removed, the graphics object is
+cleared and drawn again from scratch, including all its children.
 
-### Properties
+On the other hand, updating the `<graphics>` node properties
+will not trigger a complete redraw, but simply update the
+Phaser.Graphics attributes.### Properties
 
 These properties are set when the component is first mounted, and updated in later renders, if their value changes.
 
