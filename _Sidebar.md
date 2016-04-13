@@ -1,5 +1,5 @@
 - [Home](/evilfer/react-phaser/wiki)
-- [Context](/evilfer/react-phaser/context)
+- [Context](/evilfer/react-phaser/wiki/context)
 - [Tags](/evilfer/react-phaser/wiki/Tags)
     - [`<game>`](/evilfer/react-phaser/wiki/game)
     - [`<input>`](/evilfer/react-phaser/wiki/input)
