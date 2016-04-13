@@ -1,5 +1,7 @@
 
 - [`<game>`](/evilfer/react-phaser/wiki/game): A Phaser.Game object
+- [`<input>`](/evilfer/react-phaser/wiki/input): Configures the game input
+    - [`<key>`](/evilfer/react-phaser/wiki/key): Configures key-specific game input
 - [`<sprite>`](/evilfer/react-phaser/wiki/sprite): A Phaser.Sprite object
 - [`<graphics>`](/evilfer/react-phaser/wiki/graphics): A Phaser.Graphics object
     - [`<rect>`](/evilfer/react-phaser/wiki/rect): Renders a rectangle to a React.Graphics object
