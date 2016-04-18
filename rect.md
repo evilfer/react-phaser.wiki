@@ -6,7 +6,7 @@
 |Property|Notes|
 |---|---|
 |`x`|Horizontal position of the rectangle|
-|`y`|Vertical|
+|`y`|Vertical position of the rectangle|
 |`width`|Rectangle width|
 |`height`|Rectangle height|
 

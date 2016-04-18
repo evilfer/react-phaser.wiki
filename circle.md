@@ -5,8 +5,8 @@
 
 |Property|Notes|
 |---|---|
-|`x`|Horizontal position of the rectangle|
-|`y`|Vertical|
+|`x`|Horizontal position of the center|
+|`y`|Vertical position of the center|
 |`diameter`|Circle diameter|
 
 ### Style

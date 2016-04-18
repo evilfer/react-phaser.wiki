@@ -1,15 +1,20 @@
 
 - [`<game>`](/evilfer/react-phaser/wiki/game): A Phaser.Game object
+- [`<state>`](/evilfer/react-phaser/wiki/state): A Phaser.State object
 - [`<input>`](/evilfer/react-phaser/wiki/input): Configures the game input
     - [`<key>`](/evilfer/react-phaser/wiki/key): Configures key-specific game input
 - [`<sprite>`](/evilfer/react-phaser/wiki/sprite): A Phaser.Sprite object
 - [`<graphics>`](/evilfer/react-phaser/wiki/graphics): A Phaser.Graphics object
     - [`<rect>`](/evilfer/react-phaser/wiki/rect): Renders a rectangle to a React.Graphics object
+    - [`<roundedrect>`](/evilfer/react-phaser/wiki/roundedrect): Renders a rectangle with rounded corners to a React.Graphics object
     - [`<line>`](/evilfer/react-phaser/wiki/line): Renders a line to a React.Graphics object
+    - [`<arc>`](/evilfer/react-phaser/wiki/arc): Renders an arc to a React.Graphics object
     - [`<circle>`](/evilfer/react-phaser/wiki/circle): Renders a circle to a React.Graphics object
+    - [`<ellipse>`](/evilfer/react-phaser/wiki/ellipse): Renders an ellipse to a React.Graphics object
     - [`<shape>`](/evilfer/react-phaser/wiki/shape): Renders a shape to a React.Graphics object
         - [`<lineto>`](/evilfer/react-phaser/wiki/lineto): Renders a line inside a shape
-        - [`<curveto>`](/evilfer/react-phaser/wiki/curveto): Renders a curve inside a shape
+        - [`<beziercurveto>`](/evilfer/react-phaser/wiki/beziercurveto): Renders a bezier curve inside a shape
+        - [`<quandraticcurveto>`](/evilfer/react-phaser/wiki/quandraticcurveto): Renders a quadratic curve inside a shape
 - [`<assets>`](/evilfer/react-phaser/wiki/assets): Loads assets in a Phaser.Game preload method
     - [`<rendertexture>`](/evilfer/react-phaser/wiki/rendertexture): Renders a texture and loads it to the asset cache
     - [`<renderimage>`](/evilfer/react-phaser/wiki/renderimage): Renders an image or spritesheet and loads it to the asset cache

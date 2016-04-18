@@ -39,8 +39,12 @@ Alternatively, a shape can de defined with a string (property `s`). The string
 must be a sequence of commands, where each command starts with a letter, determining
 the command, followed by a list of comma-separated numeric values. The available commands are:
 
+- `a`: **arc**; values: `x`, `y`, `radius`, `startAngle`, `endAngle`, `anticlockwise`, `segments`
 - `m`: **move**; values: `x`, `y`
 - `l`: **line to**; values: `x`, `y`
-- `q`: **quadratic curve to**; values: `control position x`, `control position y`, `x`, `y`
+- `b`: **bezier curve to**; values: `control point x`, `control point y`, `control point 2 x`, `control point 2 y`, `x`, `y`
+- `q`: **quadratic curve to**; values: `control point x`, `control point y`, `x`, `y`
 - `c`: **circle**; values: `x`, `y`, `diameter`
+- `e`: **ellipse**; values: `x`, `y`, `width`, `height`
 - `r`: **rect**; values: `x`, `y`, `width`, `height`
+- `d`: **rounded rect**; values: `x`, `y`, `width`, `height`, `radius`

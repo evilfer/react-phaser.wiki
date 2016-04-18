@@ -1,4 +1,4 @@
-`<curveto>` draws a quadratic curve within a [`<shape>`](/evilfer/react-phaser/wiki/shape),
+`<quadraticcurveto>` draws a quadratic curve within a [`<shape>`](/evilfer/react-phaser/wiki/shape),
 from the current shape point.
 
 ### Properties
